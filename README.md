@@ -1,11 +1,40 @@
-<div align="center">
+# CODEVERSE — Gamified Programming Learning Universe
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+CODEVERSE is an interactive programming education platform built with React, TypeScript, Vite, and Tailwind CSS. It transforms learning across 10 programming languages into a structured RPG progression experience featuring live browser-based code execution, conceptual quizzes, chapter boss battles, a skill tree, and an engineering project lab.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **10 Programming Worlds**: Python, JavaScript, C, C++, Java, HTML, CSS, SQL, TypeScript, and Rust—each with an 8-level progression roadmap (`Level 1 — Initiate` through `Level 8 — Grandmaster`).
+- **9-Part Interactive Learning Engine**: Every lesson covers concept explanation, real-world relevance, analogy, syntax breakdown, runnable examples, interactive coding exercise, diagnostic quiz, practical challenge, and completion assessment.
+- **Browser-Based Execution Sandboxes**:
+  - **JavaScript**: Isolated Web Worker runtime with console capture and loop timeout safety.
+  - **TypeScript**: In-browser Sucrase transpilation + isolated Web Worker execution.
+  - **Python**: Pyodide WebAssembly Python 3 runtime (with transparent offline reporting if CDN is unreachable).
+  - **HTML & CSS**: Live sandboxed `<iframe>` renderer with real `querySelectorAll` and `getComputedStyle` verification.
+  - **SQL**: In-browser relational SQL query engine (`SELECT`, `WHERE`, `JOIN`, `GROUP BY`, `ORDER BY`, `LIMIT`, aggregates) over realistic investigation tables.
+  - **C, C++, Java, Rust**: Honest Static Syntax & AST Structure Verifier documenting native local compilation commands (`gcc`, `g++`, `javac`, `rustc`) without fabricating execution.
+- **Gamification & Progression**: Automatic XP (`+20` Lesson, `+30` Quiz, `+50` Challenge, `+150` Boss, `+250` Project), 8 global ranks, streaks, coins, achievements, daily missions, weekly quests, daily challenges, and skill trees.
+- **Persistent Local Storage**: Automatically saves progress to `localStorage` with JSON export/import and confirmed reset. Ready for future cloud-sync adapter integration.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Local Development
 
-</div>
+```bash
+npm install
+npm run dev
+```
+
+Run type checking and production build:
+
+```bash
+npm run lint
+npm run build
+```
+
+## Deploying to GitHub Pages
+
+This repository is preconfigured for static GitHub Pages hosting (`base: './'` in `vite.config.ts`) and includes `.github/workflows/deploy.yml`:
+
+1. Push this repository to GitHub with `main` as your default branch.
+2. Open your repository **Settings → Pages**.
+3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+4. Push any commit to `main` (or manually trigger the workflow under **Actions**). Your site will publish to `https://<username>.github.io/<repository>/`.
