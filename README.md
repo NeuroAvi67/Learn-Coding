@@ -30,11 +30,20 @@ npm run lint
 npm run build
 ```
 
-## Deploying to GitHub Pages
+## Deploying to GitHub Pages (`NeuroAvi67/Learn-Coding`)
 
 This repository is preconfigured for static GitHub Pages hosting (`base: './'` in `vite.config.ts`) and includes `.github/workflows/deploy.yml`:
 
-1. Push this repository to GitHub with `main` as your default branch.
-2. Open your repository **Settings → Pages**.
-3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
-4. Push any commit to `main` (or manually trigger the workflow under **Actions**). Your site will publish to `https://<username>.github.io/<repository>/`.
+1. Create an empty repository named **`Learn-Coding`** under **`NeuroAvi67`** on GitHub (`https://github.com/NeuroAvi67/Learn-Coding`).
+2. Push this project to `main`:
+   ```bash
+   git init -b main
+   git add .
+   git commit -m "Deploy CODEVERSE"
+   git remote add origin https://github.com/NeuroAvi67/Learn-Coding.git
+   git push -u origin main
+   ```
+3. Open **https://github.com/NeuroAvi67/Learn-Coding/settings/pages**.
+4. Under **Build and deployment → Source**, choose **GitHub Actions**.
+5. Once the workflow finishes under the **Actions** tab, the site will be live at:
+   `https://neuroavi67.github.io/Learn-Coding/`
